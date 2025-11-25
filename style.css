@@ -1,0 +1,106 @@
+/* ---------- Global Styling ---------- */
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4ff;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* ---------- Heading ---------- */
+h1 {
+    font-size: 36px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 50px;
+    background: #0077ff;
+    margin-bottom: 20px;
+    padding: 15px;
+    color: rgb(14, 224, 70);
+}
+
+/* ---------- Table ---------- */
+table {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    border-radius: 15px;
+    width: 90%;
+    margin: auto;
+    border-bottom: #6631f6;
+    background: rgb(112, 250, 243);
+    box-shadow: 0 0 10px #6142d2;
+}
+
+th, td {
+    border-radius: 10px;
+    border: 1px solid #f91f1f;
+    padding: 12px;
+}
+
+/* ---------- Default Header Style ---------- */
+th {
+    background: #f74a7b;
+    color: white;
+    font-weight: bold;
+}
+
+/* ---------- Hour Column ---------- */
+.hour {
+    background-color: rgb(121, 145, 240);
+    font-size: 20px;
+    color: #030811;
+    font-weight: bold;
+}
+
+/* ---------- Individual Day Header Colors ---------- */
+th.Monday,
+th.Tuesday,
+th.Wednesday,
+th.thursday,
+th.friday,
+th.saturday
+{
+    border-radius: 100;
+    background-color: rgb(8, 243, 51);
+    color: #fc3956;
+}
+
+th.thursday {
+    border-radius: 25px;
+    background-color: rgb(19, 167, 44);
+    color: #f63148;
+}
+
+th.friday {
+    border-radius: 25px;
+    background-color: rgb(15, 67, 255);
+    color: #f63148;
+}
+
+
+/* ---------- Even Row Styling ---------- */
+tr:nth-child(even) {
+    background: #eef2ff;
+}
+
+/* ---------- Hover Effect ---------- */
+td:hover {
+    background: #d7e2ff;
+    transition: 0.3s;
+}
+
+/* ---------- Thursday ---------- */
+th.thursday {
+    border-radius: 25px;
+    background: linear-gradient(135deg, #27c951, #0e7a28);
+    color: white;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* ---------- Friday ---------- */
+th.friday {
+    color: #27c951;
+    background: #1968c3;
+    border-radius: 25px;
+
